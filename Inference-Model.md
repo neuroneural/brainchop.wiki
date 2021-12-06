@@ -21,6 +21,6 @@ After training your model on 3D segmentation task, multiple converters to tfjs c
                             tfjs.converters.save_keras_model(keras_model, tfjs_target_dir)
 
 
+For more information about importing a model e.g. keras  into Tensorflow.js please refere this [tutorial](https://www.tensorflow.org/js/tutorials/conversion/import_keras)  
 
-
-
+Successful conversion to tfjs will result  into two main files, the model json file and the weights file as shown [here](https://github.com/neuroneural/neuroneural.github.io/tree/master/ModelToLoad/mnm_tfjs_me_test)
