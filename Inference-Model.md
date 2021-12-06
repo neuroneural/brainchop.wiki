@@ -15,7 +15,9 @@ After training your model on 3D segmentation task, multiple converters to tfjs c
 
                             # Python sample code
                             import tensorflowjs as tfjs
+                            # Loading the saved keras model 
                             keras_model = keras.models.load_model('path/to/model/location')
+                            # Convert and save keras to tfjs_target_dir
                             tfjs.converters.save_keras_model(keras_model, tfjs_target_dir)
 
 
