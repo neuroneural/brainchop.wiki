@@ -3,3 +3,9 @@
 For our user convenience, a [MeshNet](https://www.notion.so/GSU-MeshNet-Repository-Information-3fc1d841a3e74006a72dcc529f15bc99) segmentation model is trained and [converted](https://github.com/tensorflow/tfjs/tree/master/tfjs-converter) to [Tensorflow.js](https://www.tensorflow.org/js)(tfjs).
 
 While MeshNet Model has fewer number of parameters compared to  the classical segmentation model U-Net, it is also can achieve a competitive DICE score.  
+
+### New Models
+
+If you need to import your own 3D segmentation model, please make sure your model layers are compatible with [tfjs layers](https://js.tensorflow.org/api/latest/#Layers). 
+
+If you are using a layer not supported by tfjs, try to find a workaround. For example,  Keras batchnorm5d will  raise  an issue with tfjs model because there is not a  batchnorm5d layer in tfjs. One possible workaround here is to use a fusion technique  with Keras layers by merging batch normalization layer with convolution layer as shown in this [link](https://nenadmarkus.com/p/fusing-batchnorm-and-conv/). 
