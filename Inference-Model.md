@@ -13,6 +13,7 @@ If you are using a layer not supported by tfjs, try to find a workaround. For ex
 
 After training your model on 3D segmentation task, multiple converters to tfjs can be used from [command line](https://github.com/tensorflow/tfjs/tree/master/tfjs-converter) , or by python code such as:
 
+                            # Python sample code
                             import tensorflowjs as tfjs
                             keras_model = keras.models.load_model('path/to/model/location')
                             tfjs.converters.save_keras_model(keras_model, tfjs_target_dir)
