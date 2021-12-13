@@ -5,4 +5,4 @@
 ![brainchop Arch](https://github.com/neuroneural/brainchop/blob/master/style/brainchop_Arch.png)
 
 
-**brainchop.org high-level architecture **
+                      **brainchop.org high-level architecture **
