@@ -8,6 +8,12 @@ As a preprocessing step for proper results, T1 image needs to be normalized to 1
 
                             mri_convert original_T1.nii  new_T1.nii.gz  -c
 
+Also [conform](https://github.com/Deep-MI/FastSurfer/blob/e4ed6f7bfc18db8f653c4ffa88043a5326355ed0/FastSurferCNN/data_loader/conform.py#L28),  a python version of mri_convert, can be used  for the T1 image normalization such that:
+
+
+                             python conform.py  -i <input> -o <output>
+ 
+
 After selecting the  T1 weighted image for 3D segmentation, Brainchop applies different  preprocessing steps underneath such as:
  - Converting data to JavaScript readable format.
  - Converting input data to tensors in order to deploy tfjs framework for the 3D inference. 
