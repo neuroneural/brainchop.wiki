@@ -4,7 +4,7 @@ Brainchop is designed with current version (v1.0.0) to support T1 weighted MRI v
 
 ### Preprocessing Data
 
-Some T1 image needs to be normalized to 1x1x1 mm voxels as a preprocessing step for proper results. This normalization can be created by  using  [FreeSurfer's](https://surfer.nmr.mgh.harvard.edu/fswiki/mri_convert) command:
+Some T1 image may need to be normalized to 1x1x1 mm voxels as a preprocessing step for proper results. This normalization can be created by  using  [FreeSurfer's](https://surfer.nmr.mgh.harvard.edu/fswiki/mri_convert) command:
 
                             mri_convert original_T1.nii  new_T1.nii.gz  -c
 
