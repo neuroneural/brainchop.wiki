@@ -25,7 +25,7 @@ This project and everyone participating in it is governed by the [Code of Conduc
 > **Note:** Please don't file an issue to ask a question. You'll get faster results by using the resources below.
 
 * [Brainchop Discussions Board](https://github.com/neuroneural/brainchop/discussions)
-* [Brainchop FAQ](wiki/faq/)
+* [Brainchop Q&A](https://github.com/neuroneural/brainchop/discussions/categories/q-a)
 
 ## What should I know before I get started?
 
