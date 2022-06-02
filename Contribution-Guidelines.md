@@ -1,6 +1,4 @@
-# Contributing to Brainchop
-
-Welcome again to Brainchop, and thank you for taking the time to contribute! 
+Thank you for taking the time to contribute to Brainchop! 
 
 The following is our set of guidelines to ease your contribution. 
 
