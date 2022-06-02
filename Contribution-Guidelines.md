@@ -10,6 +10,8 @@ The following is our set of guidelines to ease your contribution.
 
 [Having a Question](#Having-a-question)
 
+[ Project Structure ](#Project-Structure)
+
 [How To Contribute?](#how-can-i-contribute)
   * [Reporting Bugs](#reporting-bugs)
   * [Your First Code Contribution](#your-first-code-contribution)
@@ -30,8 +32,8 @@ This project and everyone participating in it is governed by the [Code of Conduc
 
 
 
-Project Structure 
-=========================
+## Project Structure 
+
   * **Root**  
     * style 
     * lib
