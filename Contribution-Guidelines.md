@@ -72,7 +72,7 @@ Bugs are tracked as [GitHub issues](https://guides.github.com/features/issues/).
 
 Include details about your configuration and environment:
 
-* **Which version of OS, Browser, GPU, CPU are you using**?
+* **Which version of OS, Browser, GPU, CPU  you are using**?
 * **What size of RAM you are using**?
 * **Which model you used with the  problem**?
 
