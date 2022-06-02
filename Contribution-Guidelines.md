@@ -7,6 +7,7 @@ The following is our set of guidelines to ease your contribution.
 #### Table Of Contents
 
 [Code of Conduct](#code-of-conduct)
+
 [Having a Question](#Having-a-question)
 
 [How To Contribute?](#how-can-i-contribute)
