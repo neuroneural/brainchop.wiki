@@ -7,6 +7,7 @@ The following is our set of guidelines to ease your contribution.
 #### Table Of Contents
 
 [Code of Conduct](#code-of-conduct)
+[Having a Question](#Having-a-question)
 
 [How To Contribute?](#how-can-i-contribute)
   * [Reporting Bugs](#reporting-bugs)
@@ -26,16 +27,9 @@ This project and everyone participating in it is governed by the [Code of Conduc
 * [Brainchop Discussions Board](https://github.com/neuroneural/brainchop/discussions)
 * [Brainchop Q&A](https://github.com/neuroneural/brainchop/discussions/categories/q-a)
 
-## What should I know before I get started?
 
-### Project Structure
 
-Project-Structure
-==================
-
-Brainchop Project structure
-
-Folder structure  
+Project Structure 
 =========================
   * **Root**  
     * style 
