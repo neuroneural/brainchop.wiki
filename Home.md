@@ -4,7 +4,7 @@
 
 <div align="center">
 
-![brainchop Arch](https://github.com/neuroneural/brainchop/blob/master/style/brainchop_Arch.png)
+![brainchop Arch](https://github.com/neuroneural/brainchop/blob/master/css/images/brainchop_Arch.png)
 
 **brainchop high-level architecture**
 </div>
