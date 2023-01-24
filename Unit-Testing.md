@@ -1,1 +1,1 @@
-**Mocha** unit testing available in the browser with this [link](https://neuroneural.github.io/brainchop/test/runner.html).
+**Mocha** unit testing is available in the browser with this [link](https://neuroneural.github.io/brainchop/test/runner.html).
