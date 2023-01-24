@@ -4,7 +4,7 @@ GPU card is highly recommended on the client side.
 
 ### Memory
 
-System memory of 16 GB is highly recommended on the client side.
+System memory of 16 GB or or higher is recommended on the client side.
 
 ### Browser 
 
@@ -12,3 +12,6 @@ Brainchop needs a browser that supports JS ES6 version and webgl2 . For JS ES6 r
 
 For browsers compatible with webgl2, please refer to this [link](https://caniuse.com/webgl2). 
 
+### Verified H/W and S/W 
+
+Brainchop models have been tested on different platforms, a list of verified GPUs and software can be found [here](https://docs.google.com/spreadsheets/d/1PU4p6oN4aBfTbXZ8pO6n8fc890Y5Ck0agsIZbm_FO3I/edit#gid=0)
