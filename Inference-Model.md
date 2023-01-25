@@ -10,7 +10,7 @@ If you need to import your own 3D segmentation model, please make sure your mode
 
 If you are using a layer not supported by tfjs, try to find a workaround. For example,  Keras batchnorm5d will  raise  an issue with tfjs model because there is not a  batchnorm5d layer in tfjs. One possible workaround here is to use a fusion technique  with Keras layers by merging batch normalization layer with convolution layer as shown in this [link](https://nenadmarkus.com/p/fusing-batchnorm-and-conv/). 
 
-Brainchop is designed to accept batch input shape such that:  [null, batch_D, batch_H, batch_W, 1] (e.g. [null, 38, 38, 38, 1]), the smaller the batch dimensions the better for browser resources management. 
+In addition to full-volume inference option, Brainchop is designed also to accept batch input shape such that:  [null, batch_D, batch_H, batch_W, 1] (e.g. [null, 38, 38, 38, 1]), the smaller the batch dimensions the better for browser resources management. 
 
 After training your model on 3D segmentation task, multiple converters to tfjs can be used from [command line](https://github.com/tensorflow/tfjs/tree/master/tfjs-converter) , or by python code such as:
 
