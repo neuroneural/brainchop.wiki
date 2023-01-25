@@ -8,6 +8,6 @@ Adding 200 overlapping cubes for better accuracy can take around 120 seconds for
 
 ### Full-volume Version: 
 
-For MeshNet model of 5 filters, the pipeline takes around 35 seconds to complete the whole task and is tested with multiple browsers that support WebGL-2 
+For MeshNet model of 5 filters, the pipeline takes around 30 seconds to complete the whole task and is tested with multiple browsers that support WebGL-2 
 
-For MeshNet model of 11 filters, it takes around 108 Seconds to process the whole volume
+For MeshNet model of 11 filters, it takes around 40 Seconds to process the whole volume.
