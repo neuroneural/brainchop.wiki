@@ -11,3 +11,7 @@ Adding 200 overlapping cubes for better accuracy can take around 120 seconds for
 For MeshNet model of 5 filters, the pipeline takes around 30 seconds to complete the whole task and is tested with multiple browsers that support WebGL-2 
 
 For MeshNet model of 11 filters, it takes around 40 Seconds to process the whole volume.
+
+### Model Accuracy
+
+While MeshNet Model has fewer number of parameters compared to  the classical segmentation model U-Net, it can achieve a competitive DICE score.  For more information please refer MeshNet models segmentation accuracy and code [here](https://www.notion.so/GSU-MeshNet-Repository-Information-3fc1d841a3e74006a72dcc529f15bc99).
