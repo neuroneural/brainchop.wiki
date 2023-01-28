@@ -1,6 +1,6 @@
 ### GPU 
 
-GPU card is highly recommended on the client side.
+GPU card is highly recommended on the client side. For example GeForce GTX 1050 Ti  was able to run all the models. 
 
 ### Memory
 
