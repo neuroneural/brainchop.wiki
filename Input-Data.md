@@ -1,10 +1,10 @@
 ### Data Format
 
-Brainchop is designed with current version (v1.0.0) to support T1 weighted MRI volumes segmentation. The input must be a T1 brain volume in the Nifti format. 
+Brainchop is designed with current version to support T1 weighted MRI volumes segmentation. The input must be a T1 brain volume in the Nifti format. 
 
 ### Preprocessing Data
 
-T1 image needs to be in shape 256x256x256,  scaled and resampled to 1x1x1 mm voxels as a preprocessing step for proper results. This preprocessing can be made by brainchop using **mri_convert.js**, and also can be created by  using  [FreeSurfer's](https://surfer.nmr.mgh.harvard.edu/fswiki/mri_convert) command:
+T1 image needs to be in volumetric shape 256x256x256,  scaled and resampled to 1x1x1 mm voxels as a preprocessing step for proper results. This preprocessing can be made automatically in brainchop  using **mri_convert.js**, or can be made by  using  [FreeSurfer's](https://surfer.nmr.mgh.harvard.edu/fswiki/mri_convert) CLI command:
 
                             mri_convert original_T1.nii  new_T1.nii.gz  -c
 
