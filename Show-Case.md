@@ -1,6 +1,6 @@
 Brainchop is designed with current version to support T1 weighted MRI volumes segmentation in the browser. The input must be a T1 brain volume in the Nifti format.
 
-In this example we will show best practice to use brainchop with a sample data from MRI public  human brain dataset such as [Mindboggle101](https://www.synapse.org/#!Synapse:syn18486911),  where we can download the brain MRI sample: 
+This example shows best practice to use brainchop with a sample data from MRI public  human brain dataset such as [Mindboggle101](https://www.synapse.org/#!Synapse:syn18486911),  where we can download the brain MRI sample: 
 
 
                             NKI-RS-22_volumes/NKI-RS-22-1/t1weighted.nii.gz
