@@ -38,9 +38,7 @@ https://user-images.githubusercontent.com/36082112/223046085-292bf8cc-0610-41bc-
 ### 4 - Output visualization
 brainchop supports 3D real-time rendering of the input and output volume by using Three.js  with the capability of Region of Interest (ROI) selection. 
 
-Normally 3D noisy regions  may result from the inference process due to possible bias,  variance and irreducible error (e.g. noise with data). To remove these noisy volumes we designed a  3D connected components algorithm to filter out those noisy regions. 
-
-After verifying the output it can be saved locally as Nifti file format.
+Normally 3D noisy regions  may result from the inference process due to possible bias,  variance and irreducible error (e.g. noise with data). To remove these noisy volumes we designed a  3D connected components algorithm to filter out those noisy regions.  After verifying the output it can be saved locally as Nifti file format.
 
 https://user-images.githubusercontent.com/36082112/223046813-a4db5c38-01d1-4488-af89-1261fbb97f05.mp4
 
