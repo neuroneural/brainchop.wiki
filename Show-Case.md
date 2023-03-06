@@ -11,7 +11,7 @@ The T1 sample has a shape of  [192,256,256]   with 32 bits voxel values.
 
 ### 1 - Preprocessing Data
 
-T1 image needs to be in volumetric shape 256x256x256,  scaled and resampled to 1x1x1 mm voxels as a preprocessing step for proper results. This preprocessing can be made automatically in brainchop  using **mri_convert.js** .
+T1 image needs to be in volumetric shape 256^3,  scaled and resampled to 1 mm voxels as a preprocessing step for proper results. This preprocessing can be made automatically in brainchop UI by calling  **mri_convert.js** .
 
 
 
@@ -20,7 +20,7 @@ https://user-images.githubusercontent.com/36082112/223041239-4ebda1cb-3a00-427d-
 
 
 
-### 2 - Data enhancements 
+### 2 - Data Enhancements 
 
 After reshaping/scaling/resampling the input MRI, brainchop can run basic volumetric enhancement operations to improve the inference results and input data visualization such as threshold voxel values, remove noisy voxels around the brain by using 3D Connected components algorithm, and increase the brain global contrast by using volumetric histogram equalization.  
 
