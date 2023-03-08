@@ -40,4 +40,21 @@ Importing above files can easily done using model **browse** option from model l
 
 </div>
 
+In addition to the model and weights files mentioned above, the model browsing form has also following settings:
+
+* **Labels**:   The labels.json file that has a schema  such as:
+                       {"0": "background", "1": "Grey Matter", "2": "White Matter"}
+
+
+* **Colors**: The colorLUT.json  file that has a schema  such as:
+                      {"0": "rgb(0,0,0)", "1": "rgb(0,255,0)", "2": "rgb(0,0,255)"}
+
+
+* **Transpose Input**:  Transpose 3D MRI input data axis for best inference input orientation.  
+
+* **Crop Input** : For speed-up the inference with limited browser memory, cropping brain from background before feeding the result to the inference model can lower memory use. 
+* **Crop Padding** :  Add Padding to cropped brain 3D image for better inference results. 
+
+* **Pre-Model Masking**:  Select a masking model for cropping the brain. 
+* **Filter Output By Mask**:  This is a voxel-wise multiplication of the resulting output and the mask resulted from the pre-model inference. This option can be used to clean any wrongly segmented regions (e.g. skull areas) but also it can result in removing some properly segmented regions. 
 
