@@ -30,3 +30,14 @@ Successful conversion to tfjs will result  into two main files, the model json f
 * The binary weights file (i.e. *.bin) consists of the concatenated weight values.
 
 Importing above files can easily done using model **browse** option from model list.
+
+<br>
+<br>
+
+<div align="center">
+
+![Screenshot 2023-03-07 at 21-43-30 Brainchop](https://user-images.githubusercontent.com/36082112/223606711-199b0eec-eca0-45c7-8b21-f9c3fcec996f.png)
+
+</div>
+
+
