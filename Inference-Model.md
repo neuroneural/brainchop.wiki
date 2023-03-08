@@ -38,15 +38,19 @@ Importing above files can easily done using model **browse** option from model l
 
 ![Screenshot 2023-03-07 at 21-43-30 Brainchop](https://user-images.githubusercontent.com/36082112/223606711-199b0eec-eca0-45c7-8b21-f9c3fcec996f.png)
 
+**Brainchop browsing window to load custom models**
+
 </div>
 
 In addition to the model and weights files mentioned above, the model browsing form has also the following settings:
 
 * **Labels**:   The labels.json file that has a schema  such as:
+
                        {"0": "background", "1": "Grey Matter", "2": "White Matter"}
 
 
 * **Colors**: The colorLUT.json  file that has a schema  such as:
+
                       {"0": "rgb(0,0,0)", "1": "rgb(0,255,0)", "2": "rgb(0,0,255)"}
 
 
