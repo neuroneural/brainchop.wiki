@@ -4,7 +4,7 @@ Normally 3D noisy regions  may result from the inference process due to possible
 
 ### Data Visualization 
 
-[Papaya](https://mangoviewer.com/papaya.html) viewers is used to visualize the input and output images.  A composite operation also provided to subjectively verify the output image accuracy. Different ColorLUT can be applied to enhance the visualization process.
+[Papaya](https://mangoviewer.com/papaya.html) viewers are used to visualize the input and output images.  A composite operation also provided to subjectively verify the output image accuracy. Different ColorLUT can be applied to enhance the visualization process.
 
 ### Saving Output
 
