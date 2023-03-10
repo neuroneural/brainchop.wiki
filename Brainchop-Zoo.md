@@ -40,7 +40,7 @@ Users are welcomed to contribute with their 3D MRI segmentation models.
                                  
 **Cortical Atlas 50**: Parcellate brain cortical areas into 50 regions.It is highly recommended to use dedicated graphics card with it. 
                                
-**FS aparc+aseg Atlas 104**: FreeSurfer aparc+aseg atlas 104 parcellate brain areas into 104 regions. It contains a combination of the Desikan-Killiany atlas for cortical area and also segmentation of subcortical regions. It needs at least texture size of 18121 MB
+**FS aparc+aseg Atlas 104**: FreeSurfer aparc+aseg atlas 104 parcellate brain areas into 104 regions. It contains a combination of the Desikan-Killiany atlas for cortical area and also segmentation of subcortical regions. It needs at least texture size of 18121.
                                 
-**FS aparc+aseg Atlas 104 (failsafe)**: FreeSurfer aparc+aseg atlas 104 parcellates brain into 104 regions. It combines Desikan-Killiany cortical atlas  and subcortical regions. The model partitions T1 volume into smaller cubes for inference to overcome browser limitations but leads to longer computation and lower accuracy."
+**FS aparc+aseg Atlas 104 (failsafe)**: FreeSurfer aparc+aseg atlas 104 parcellates brain into 104 regions. It combines Desikan-Killiany cortical atlas  and subcortical regions. The model partitions T1 volume into smaller cubes for inference to overcome browser limitations but leads to longer computation and lower accuracy.  It needs at least texture size of 16384.
               
