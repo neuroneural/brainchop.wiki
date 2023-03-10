@@ -38,7 +38,7 @@ Users are welcomed to contribute with their 3D MRI segmentation models.
 **Compute Brain Mask (failsafe)**: This masking version partitions T1 image into cubes of smaller 64x64x64 size and processes one at a time. This helps to overcome browser limitations but leads to longer computation and lower accuracy than **Compute Brain Mask (FAST)** model.
                               
                                  
-**Cortical Atlas 50**: Parcellate brain cortical areas into 50 regions.It is highly recommended to use dedicated graphics card with it. 
+**Cortical Atlas 50**: Parcellate brain cortical areas into 50 regions.It is highly recommended to use dedicated graphics card with this model. 
                                
 **FS aparc+aseg Atlas 104**: FreeSurfer aparc+aseg atlas 104 parcellate brain areas into 104 regions. It contains a combination of the Desikan-Killiany atlas for cortical area and also segmentation of subcortical regions. It needs at least texture size of 18121.
                                 
