@@ -22,7 +22,7 @@ Users can check their browser resources window by click on ![Screenshot 2023-03-
 
 <div align="center">
 
-![Screenshot from 2023-03-10 16-32-06](https://user-images.githubusercontent.com/36082112/224432813-1e7d4d7f-6daf-45ad-9ab0-3b903fb70eee.png)
+![Screenshot from 2023-03-10 16-52-47](https://user-images.githubusercontent.com/36082112/224435775-08e02970-f0af-4104-9310-33adfac46de7.png)
 
 </div>
 
