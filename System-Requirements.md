@@ -28,8 +28,6 @@ Users can check their browser resources window by click on ![Screenshot 2023-03-
 
 **Recommended Texture Size for segmentation models**: 
 
-**Subvolume GWM (failsafe)** : Gray and white matter segmentation model. This model partitions T1 image into cubes of smaller 64x64x64 size and processes one at a time. This helps to overcome browser limitations but leads to longer computation and lower accuracy.
-
 **Full Brain GWM (light)**: At least texture size of  **9159**. 
 
 **Full Brain GWM (large)**: At least texture size of  **13585**.
