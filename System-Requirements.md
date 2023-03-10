@@ -47,4 +47,4 @@ Users can check their browser resources window by click on ![Screenshot 2023-03-
                                
 **FS aparc+aseg Atlas 104**: At least texture size of 18121. Recommended **32768**.
                                 
-**FS aparc+aseg Atlas 104 (failsafe)**:At least texture size of **16384**.
+**FS aparc+aseg Atlas 104 (failsafe)**: At least texture size of **16384**.
