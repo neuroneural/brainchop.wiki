@@ -1,6 +1,6 @@
 Users are welcome to contribute with their 3D MRI segmentation models.
 
-**Brainchop.org** is designed to enhance **extensibility**, and we encourage end-users to train their own [MeshNet](https://www.notion.so/GSU-MeshNet-Repository-Information-3fc1d841a3e74006a72dcc529f15bc99) models on any 3D MRI task (e.g. Tumor segmentation ) and add it to Brainchop Model zoo [folder](https://github.com/neuroneural/brainchop/tree/master/models). Also, new model files (i.e. model.json and group1-shard1ofx.bin) can be directly uploaded to Brainchop UI using the "**Browse**" option from the "**Models**" list. 
+**Brainchop.org** is designed to enhance **extensibility**, and we encourage end-users to train their own [MeshNet](https://medium.com/pytorch/catalyst-neuro-a-3d-brain-segmentation-pipeline-for-mri-b1bb1109276a) models on any 3D MRI task (e.g. Tumor segmentation ) and add it to Brainchop Model zoo [folder](https://github.com/neuroneural/brainchop/tree/master/models). Also, new model files (i.e. model.json and group1-shard1ofx.bin) can be directly uploaded to Brainchop UI using the "**Browse**" option from the "**Models**" list. 
 
 
 <div align="center">
