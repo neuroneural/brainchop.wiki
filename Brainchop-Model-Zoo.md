@@ -7,7 +7,7 @@ Users are welcome to contribute with their 3D MRI segmentation models.
 
 ![Interface](https://github.com/neuroneural/brainchop/blob/master/css/images/DL_Arch.png)
 
-**Meshnet deep learning architecture**
+**[MeshNet](https://medium.com/pytorch/catalyst-neuro-a-3d-brain-segmentation-pipeline-for-mri-b1bb1109276a) deep learning architecture**
 </div>
 
 
