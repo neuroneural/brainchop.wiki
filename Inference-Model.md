@@ -1,18 +1,18 @@
 ### Default Models
 
-For the user convenience, the [MeshNet](https://medium.com/pytorch/catalyst-neuro-a-3d-brain-segmentation-pipeline-for-mri-b1bb1109276a) segmentation models are trained and [converted](https://github.com/tensorflow/tfjs/tree/master/tfjs-converter) to [Tensorflow.js](https://www.tensorflow.org/js)(tfjs).
+For end user convenience, the [MeshNet](https://medium.com/pytorch/catalyst-neuro-a-3d-brain-segmentation-pipeline-for-mri-b1bb1109276a) segmentation models are trained and [converted](https://github.com/tensorflow/tfjs/tree/master/tfjs-converter) to [Tensorflow.js](https://www.tensorflow.org/js)(tfjs).
 
-While MeshNet Model has fewer number of parameters compared to  the classical segmentation model U-Net, it is also can achieve a competitive DICE score.  
+While MeshNet Model has fewer parameters than the classical segmentation model U-Net, it can also achieve a competitive DICE score. 
 
 ### New Models
 
 If you need to import your own 3D segmentation model, please make sure your model layers are compatible with [tfjs layers](https://js.tensorflow.org/api/latest/#Layers). 
 
-If you are using a layer not supported by tfjs, try to find a workaround. For example,  Keras batchnorm5d will  raise  an issue with tfjs model because there is not a  batchnorm5d layer in tfjs. One possible workaround here is to use a fusion technique  with Keras layers by merging batch normalization layer with convolution layer as shown in this [link](https://nenadmarkus.com/p/fusing-batchnorm-and-conv/). 
+If you are using a layer not supported by tfjs, try to find a workaround. For example,  Keras batchnorm5d will raise an issue with tfjs model because there is no batchnorm5d layer in tfjs. One possible workaround here is to use a fusion technique  with Keras layers by merging the batch normalization layer with the convolution layer as shown in this [link](https://nenadmarkus.com/p/fusing-batchnorm-and-conv/). 
 
-In addition to full-volume inference option, Brainchop is designed also to accept batch input shape such that:  [null, batch_D, batch_H, batch_W, 1] (e.g. [null, 38, 38, 38, 1]), the smaller the batch dimensions the better for browser resources management. 
+In addition to the full-volume inference option, Brainchop is designed also to accept batch input shape such that:  [null, batch_D, batch_H, batch_W, 1] (e.g. [null, 38, 38, 38, 1]), the smaller the batch dimensions the better for browser resources management. 
 
-After training your model on 3D segmentation task, multiple converters to tfjs can be used from [command line](https://github.com/tensorflow/tfjs/tree/master/tfjs-converter) , or by python code such as:
+After training your model on 3D segmentation task, multiple converters to tfjs can be used from [command line](https://github.com/tensorflow/tfjs/tree/master/tfjs-converter), or by Python code such as:
 
                             # Python sample code
                             import tensorflowjs as tfjs
@@ -22,14 +22,14 @@ After training your model on 3D segmentation task, multiple converters to tfjs c
                             tfjs.converters.save_keras_model(keras_model, tfjs_target_dir)
 
 
-For more information about importing a model (e.g. keras)  into Tensorflow.js please refere this [tutorial](https://www.tensorflow.org/js/tutorials/conversion/import_keras)  
+For more information about importing a model (e.g. Keras)  into TensorFlow.js please refer to this [tutorial](https://www.tensorflow.org/js/tutorials/conversion/import_keras)  
 
-Successful conversion to tfjs will result  into two main files, the model json file and the weights file as shown [here](https://github.com/neuroneural/brainchop/tree/master/models/mnm_tfjs_me_test)
+Successful conversion to tfjs will result  in two main files, the model.json file, and the weights bin file, as shown [here](https://github.com/neuroneural/brainchop/tree/master/models/mnm_tfjs_me_test)
 
 * The model.json file consists of model topology and weights manifest.
 * The binary weights file (i.e. *.bin) consists of the concatenated weight values.
 
-Importing above files can easily done using model **browse** option from model list.
+Importing the above files can easily be done using the model **browse** option from the model list.
 
 <br>
 <br>
@@ -42,7 +42,7 @@ Importing above files can easily done using model **browse** option from model l
 
 </div>
 
-In addition to the model and weights files mentioned above, the model browsing form has also the following settings:
+In addition to the model and weights files mentioned above, the model browsing form also has the following settings:
 
 * **Labels**:   The labels.json file that has a schema  such as:
 
@@ -56,9 +56,10 @@ In addition to the model and weights files mentioned above, the model browsing f
 
 * **Transpose Input**:  Transpose 3D MRI input data axis for best inference input orientation.  
 
-* **Crop Input** : For speed-up the inference with limited browser memory, cropping brain from background before feeding the result to the inference model can lower memory use. 
+* **Crop Input** : To speed up the inference with the limited browser memory, cropping the brain from the background before feeding the result to the inference model can lower memory use. 
+
 * **Crop Padding** :  Add Padding to cropped brain 3D image for better inference results. 
 
 * **Pre-Model Masking**:  Select a masking model for cropping the brain. 
-* **Filter Output By Mask**:  This is a voxel-wise multiplication of the resulting output and the mask resulted from the pre-model inference. This option can be used to clean any wrongly segmented regions (e.g. skull areas) but also it can result in removing some properly segmented regions. 
+* **Filter Output By Mask**:  This is a voxel-wise multiplication of the resulting output and the mask resulting from the pre-model inference. This option can filter any wrongly segmented regions (e.g., skull areas), but it can also result in removing some properly segmented regions. 
 
