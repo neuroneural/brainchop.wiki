@@ -72,3 +72,13 @@ export function forceHalfFloat(): void {
   env().set('WEBGL_FORCE_F16_TEXTURES', true);
 
 }
+
+OR
+
+tf.env().set('WEBGL_FORCE_F16_TEXTURES', true);
+
+-----------------------------------------------------------------------
+
+tf.env().getNumber('WEBGL_VERSION')
+
+returns  1 or 2
