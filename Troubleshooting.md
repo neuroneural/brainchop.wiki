@@ -17,3 +17,26 @@ document.head.appendChild(script);
 tf.ENV.getBool('WEBGL_RENDER_FLOAT32_CAPABLE'): false means the device only supports 16 bit floating point textures.
 
 tf.ENV.getBool('WEBGL_RENDER_FLOAT32_ENABLED'): True means tfjs is currently using 32 bit textures.
+
+------------------------------------------------------------------
+
+const nodeGles = require('node-gles');
+
+const nodeGl = nodeGles.binding.createWebGLRenderingContext();
+
+// TODO(kreeger): These are hard-coded GL integration flags. These need to be
+// updated to ensure they work on all systems with proper exception reporting.
+
+tf.env().set('WEBGL_VERSION', 2);
+
+tf.env().set('WEBGL_RENDER_FLOAT32_ENABLED', true);
+
+tf.env().set('WEBGL_DOWNLOAD_FLOAT_ENABLED', true);
+
+tf.env().set('WEBGL_FENCE_API_ENABLED', true);  // OpenGL ES 3.0 and higher..
+
+tf.env().set(
+    'WEBGL_MAX_TEXTURE_SIZE', nodeGl.getParameter(nodeGl.MAX_TEXTURE_SIZE));
+
+tf.webgl.setWebGLContext(2, nodeGl);
+
