@@ -24,6 +24,10 @@ Also
 
 tf.ENV.getBool('WEBGL_FORCE_F16_TEXTURES') 
 
+To set F16
+
+tf.env().set('WEBGL_FORCE_F16_TEXTURES', true);
+
 ------------------------------------------------------------------
 
 const nodeGles = require('node-gles');
