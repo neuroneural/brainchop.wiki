@@ -52,3 +52,13 @@ ENV.registerFlag('WEBGL_RENDER_FLOAT32_ENABLED', () => {
 
 });
 
+---------------------------------------------------------------------
+Enforce use of half precision textures if available on the platform.
+
+
+
+export function forceHalfFloat(): void {
+
+  env().set('WEBGL_FORCE_F16_TEXTURES', true);
+
+}
