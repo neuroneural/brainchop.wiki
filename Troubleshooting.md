@@ -16,7 +16,13 @@ document.head.appendChild(script);
 
 tf.ENV.getBool('WEBGL_RENDER_FLOAT32_CAPABLE'): false means the device only supports 16 bit floating point textures.
 
-tf.ENV.getBool('WEBGL_RENDER_FLOAT32_ENABLED'): True means tfjs is currently using 32 bit textures.
+tf.ENV.getBool('WEBGL_RENDER_FLOAT32_ENABLED'): true means tfjs is currently using 32 bit textures.
+
+tf.ENV.get('WEBGL_FORCE_F16_TEXTURES'): false means 16 bit textures not currently used
+
+Also
+
+tf.ENV.getBool('WEBGL_FORCE_F16_TEXTURES') 
 
 ------------------------------------------------------------------
 
