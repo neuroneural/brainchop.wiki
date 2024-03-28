@@ -13,4 +13,13 @@ To preserving end-user MRI data privacy, unlike traditional web applications, br
 
 
 ### <a name='Q3'></a> Why some outputs may not show up?
-![Screenshot 2024-03-28 at 01-39-40 Brainchop](https://github.com/neuroneural/brainchop/assets/36082112/e8fe538c-8d05-4386-b1b2-9395c083e6b6)
+
+![Screenshot 2024-03-28 at 01-48-58 Brainchop](https://github.com/neuroneural/brainchop/assets/36082112/17521afc-916d-4078-b24a-53d8ea2e2544)
+
+There are multiple reasons can cause the inference model produce no output or non expected output, these reasons includes and not limited to the following:
+
+**1- The browser:**  Sometimes changing the browser can solve this issue.   
+
+**2- The sample:** If the sample is clinical scan it may not show output with small models such as GWM light models.  
+
+
