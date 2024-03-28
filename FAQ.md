@@ -20,6 +20,6 @@ There are multiple reasons can cause the inference model produce no output or no
 
 **1- The browser:**  Sometimes changing the browser can solve this issue.   
 
-**2- The sample:** If the sample is clinical scan it may not show output with small models such as GWM light models.  
+**2- The sample:** If the sample is clinical scan it may not show output with small models such as GWM light models.  Try to use more robust models, or use the low memory and slow version of the model.  
 
 
