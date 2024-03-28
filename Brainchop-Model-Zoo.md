@@ -15,6 +15,16 @@ Users are welcome to contribute with their 3D MRI segmentation models.
 <br>
 <br>
 
+### Brainchop Models for v2.4.0 and above
+
+**Flash filet :**  A really small model, lightning fast and easy on resources. It also works great on data that is of similar quality to the HCP structural MRIs. It is called “Full brain GWM (light)” in the menu.
+
+**Thin slice :** These models are of high quality but can be fragile if input T1s are highly variable and especially are far from healthy adult data. 
+
+**Rough chop :** This is a completely new model that we have not had on [brainchop.org](http://brainchop.org/) yet!  The model may not be as refined as the 'thin slice' class on good quality data, but it produces reasonable results on a wide variety of data qualities and types, including clinical scans. It even shows some success on infant data!
+
+
+
 ### Brainchop v2.2.0 Models
 
 **Subvolume GWM (failsafe)** : Gray and white matter segmentation model. This model partitions T1 image into cubes of smaller 64x64x64 size and processes one at a time. This helps to overcome browser limitations but leads to longer computation and lower accuracy.
