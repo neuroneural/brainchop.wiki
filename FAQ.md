@@ -24,6 +24,6 @@ There are multiple reasons can cause the inference model produce no output or no
 
 **3- The model:** If the issue resulted from a model fast version (e.g. Aparc+Aseg 104 (High Mem, Fast) ), try to use the low memory and slow version of the model (e.g. Aparc+Aseg 104 (Low Mem, Slow) ).  
 
-Finally if you need help with any issue please feel free to report the issue or open a discussion thread. 
+Finally if you need help with any issue please feel free to report the [issue](https://github.com/neuroneural/brainchop/issues/new) or open a [discussion](https://github.com/neuroneural/brainchop/discussions/new/choose). 
 
 
