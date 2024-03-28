@@ -15,7 +15,7 @@ Users are welcome to contribute with their 3D MRI segmentation models.
 <br>
 <br>
 
-### Current Models
+### Brainchop v2.2.0 Models
 
 **Subvolume GWM (failsafe)** : Gray and white matter segmentation model. This model partitions T1 image into cubes of smaller 64x64x64 size and processes one at a time. This helps to overcome browser limitations but leads to longer computation and lower accuracy.
 
