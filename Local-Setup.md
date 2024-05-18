@@ -6,7 +6,9 @@ In general, the user can to call Brainchop directly in the browser via www.brain
 > > * npm install
 > > * npm run dev
 > * Now you can run the demo in the browser with the free port (e.g.,  http://localhost:3000 )
-> * To build
+> * This make brainchop developing interactively: when you save modified source files the web page is reloaded
+
+> * To build: 
 > > * npm run build
 
 * For v3.4.0 and previous versions: 
