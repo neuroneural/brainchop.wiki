@@ -1,9 +1,6 @@
 <div align="center">
 
 <div align="center">
-  <video width="60%" controls>
-    <source src="https://github.com/neuroneural/brainchop/releases/download/v1.4.0/brainchopV1_3.mp4" type="video/mp4">
-    Your browser does not support the video tag.
-  </video>
+  <iframe width="560" height="315" src="https://www.youtube.com/watch?v=n9o6OnzMNSQ&t=0s" frameborder="0" allowfullscreen></iframe>
 </div>
 
