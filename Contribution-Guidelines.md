@@ -21,6 +21,16 @@ The following is our set of guidelines to ease your contribution.
 
 This project and everyone participating in it is governed by the [Code of Conduct](https://github.com/neuroneural/brainchop/wiki/CODE-OF-CONDUCT). By participating, you are expected to uphold this code. Please report unacceptable behavior to [brainchop@github.com](mailto:brainchop@github.com).
 
+
+## Contribution and Authorship Guidelines
+
+If you use or modify Brainchop in a derivative work intended for publication (such as a research paper or software tool), please acknowledge the original Brainchop project and the original authors. Proper citation should include the following:
+
+"Brainchop, originally developed by Mohamed Masoud and Sergey Plis (2023), was used in the development of this work."
+
+We also request that significant contributions to derivative works be recognized by including original authors as co-authors, where appropriate.
+
+
 ## Having a question? 
 
 > **Note:** Please don't file an issue to ask a question. You'll get faster results by using the resources below.
@@ -87,3 +97,7 @@ Please follow these steps to have your contribution considered by the maintainer
 4. After you submit your pull request, verify that all [status checks](https://help.github.com/articles/about-status-checks/) are passing <details><summary>What if the status checks are failing?</summary>If a status check is failing, and you believe that the failure is unrelated to your change, please leave a comment on the pull request explaining why you believe the failure is unrelated. A maintainer will re-run the status check for you. If we conclude that the failure was a false positive, then we will open an issue to track that problem with our status check suite.</details>
 
 5. Don't delete your forked repository until your pull request approved and merged. 
+
+
+
+
